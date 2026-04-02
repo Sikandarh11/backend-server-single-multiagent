@@ -9,6 +9,8 @@ from agent import Swarm
 from agents import triage_agent, weather_agent
 from schemas import ChatRequest, ChatResponse
 
+import utils.transport
+import utils.session
 _ = load_dotenv()
 
 app = FastAPI(title="Agent Studio Backend")
